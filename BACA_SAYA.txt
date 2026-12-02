@@ -1,0 +1,21 @@
+BILIK PBS - SMK BUGAYA II, SEMPORNA
+Portal 3D Bilik Pentaksiran Berasaskan Sekolah (PBS) untuk guru.
+Versi 0.6
+
+FAIL DALAM REPO INI
+- index.html            : portal 3D (jangan ubah secara manual)
+- tetapan.js            : pautan pelayan Apps Script (/exec)
+- sw.js                 : service worker (aplikasi boleh dipasang)
+- manifest.webmanifest  : nama dan ikon aplikasi
+- ikon-*.png, apple-touch-icon.png, favicon.png : ikon
+
+DATA GURU DAN PAUTAN
+Semua ID guru, kata laluan dan pautan Google Sheet disimpan dalam
+Google Sheet "Pangkalan Data Portal PBS SMK Bugaya II" (bukan di sini).
+Tukar pautan dalam helaian "Pautan", kemudian menu Portal PBS >
+Kosongkan cache pautan.
+
+KEMAS KINI
+- Kemas kini Code.gs: Deploy > Manage deployments > pensel > New version > Deploy
+  (pautan /exec kekal; tetapan.js tidak perlu diubah).
+- Kemas kini index.html: naikkan VERSI dalam sw.js juga.
